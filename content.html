@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Detailed guide to strong passwords, passphrases, password managers, and multi-factor authentication.">
+    <title>Passwords and MFA | Password Security and MFA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header>
+        <div class="brand"><img src="images/leaf.svg" alt="Green pine tree logo">
+            <p>Rooted: Password Security and MFA</p>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="content.html" aria-current="page">Passwords and MFA</a></li>
+                <li><a href="resources.html">Tips and References</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section>
+            <h1>Passwords and multi-factor authentication</h1>
+            <p>This page covers the two main tools for protecting an account: the password you choose and the extra
+                verification step you add.</p>
+        </section>
+
+        <section id="passwords">
+            <h2>Part 1: Building a strong password</h2>
+            <h3>Length beats complexity</h3>
+            <p>Length is prioritised over complexity in NIST’s guidelines on digital identity (SP 800-63B). People tend to use standard methods to create passwords where a combination of special characters, numbers and upper case letters is enforced – for example using ‘P@ssw0rd’ or appending ‘123’ to a password. 
+                Long passwords (minimum of 64 characters) are encouraged. Users should also be able to paste passwords into a system. Systems must compare entered passwords with databases of previously leaked passwords. Rather than setting regular password expiry dates, only change a password if you suspect that it has been compromised.</p>
+
+            <h3>The three random words method</h3>
+            <p>The UK National Cyber Security Centre (NCSC) suggests joining three random words, for example <em>cobalt
+                    ferry window</em>. The result is longer, easier to remember, and harder to guess than a short,
+                symbol-filled password. The words must be genuinely random. Phrases built from your pet, birthday, or
+                favorite team are easy for attackers to guess.</p>
+
+            <h3>Do and don’t</h3>
+            <div class="grid">
+                <div class="card do">
+                    <h4>Do</h4>
+                    <ul>
+                        <li>Use a different password for every account.</li>
+                        <li>Use a password manager to create and store them.</li>
+                        <li>Pick a long master passphrase you can remember.</li>
+                        <li>Change a password right away after a breach.</li>
+                    </ul>
+                </div>
+                <div class="card dont">
+                    <h4>Don’t</h4>
+                    <ul>
+                        <li>Reuse a password across sites.</li>
+                        <li>Use names, birthdays, or “password” and “123456”.</li>
+                        <li>Share passwords by chat or email.</li>
+                        <li>Write them where others can see them.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Why a password manager helps</h3>
+            <p>Three random words work for a few important logins, but nobody can memorize dozens of unique passwords. A
+                password manager generates strong, unique passwords and fills them in for you. You only need to remember
+                one strong master passphrase.</p>
+        </section>
+
+        <section id="mfa">
+            <h2>Part 2: Multi-factor authentication (MFA)</h2>
+            <p>MFA requires two or more proofs of identity. A username and password together still count as one factor,
+                because both are things you know. MFA is also called two-factor authentication (2FA), two-step
+                verification, or two-step authentication.</p>
+
+            <h3>The three factor types</h3>
+            <div class="table-wrap">
+                <table>
+                    <caption>Authentication factors</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Factor</th>
+                            <th scope="col">Meaning</th>
+                            <th scope="col">Examples</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Something you know</th>
+                            <td>Information kept in your memory</td>
+                            <td>Password, PIN</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Something you have</th>
+                            <td>A physical item or device</td>
+                            <td>Phone, authenticator app, security key</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Something you are</th>
+                            <td>A body feature</td>
+                            <td>Fingerprint, face scan</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Choosing an MFA method</h3>
+            <p>CISA says any MFA is better than none, and a code sent to your phone is the simplest form. Stronger
+                options exist, and CISA ranks physical tokens using FIDO authentication as the strongest. FIDO-based
+                methods, including passkeys, are phishing-resistant, meaning a fake website cannot trick you into
+                handing over the second factor.</p>
+            <div class="table-wrap">
+                <table>
+                    <caption>MFA methods from general to stronger</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Method</th>
+                            <th scope="col">Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Code by text or email</th>
+                            <td>Easy and widely available. Better than nothing, but weaker than the options below.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Authenticator app</th>
+                            <td>Codes are made on your device. Number matching on push prompts is more secure than a
+                                plain approve button.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Security key or passkey (FIDO)</th>
+                            <td>Phishing-resistant and the strongest option where a service supports it.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>How to turn on MFA</h3>
+            <ol>
+                <li>Open the security settings of your most-used accounts: email first, then social media, school, and
+                    banking.</li>
+                <li>Look for “two-factor authentication,” “multifactor authentication,” or “two-step verification.”</li>
+                <li>Pick the strongest method offered.</li>
+                <li>Save the backup codes somewhere safe and offline.</li>
+                <li>If an account has no MFA option, ask the company to add one.</li>
+            </ol>
+        </section>
+    </main>
+   
+</body>
+
+</html>
